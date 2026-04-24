@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="ky">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>EcoPay - Жашыл Сом | Экологиялык платформа</title>
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- CSS стилдер -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Навигация -->
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fas fa-leaf"></i>
+        <span>EcoPay</span>
+        <span
+          style="
+            font-size: 0.9rem;
+            background: #2f6b2f;
+            padding: 2px 8px;
+            border-radius: 20px;
+          "
+          >Жашыл Сом</span
+        >
+      </div>
+      <div class="nav-links">
+        <button class="nav-btn active" data-section="home">
+          <i class="fas fa-home"></i> Башкы
+        </button>
+        <button class="nav-btn" data-section="game">
+          <i class="fas fa-gamepad"></i> Оюн
+        </button>
+        <button class="nav-btn" data-section="tasks">
+          <i class="fas fa-tree"></i> Тапшырма
+        </button>
+        <button class="nav-btn" data-section="prices">
+          <i class="fas fa-seedling"></i> Дарак баасы
+        </button>
+        <button class="nav-btn" data-section="recycle">
+          <i class="fas fa-recycle"></i> Компаниялар
+        </button>
+        <button class="nav-btn" data-section="chatbot">
+          <i class="fas fa-robot"></i> Чатбот
+        </button>
+        <button class="nav-btn" data-section="profile">
+          <i class="fas fa-user"></i> Профиль
+        </button>
+      </div>
+      <div class="user-balance">
+        <span
+          ><i class="fas fa-coins"></i>
+          <span id="balanceSom">1000</span> сом</span
+        >
+        <span
+          ><i class="fas fa-star"></i>
+          <span id="balancePoints">100 000</span> упай</span
+        >
+      </div>
+    </nav>
+
+    <div class="container">
+      <!-- ================= БАШКЫ БЕТ (HOME) ================= -->
+      <section id="home-section" class="section active-section">
+        <div class="hero">
+          <h1>
+            <i class="fas fa-globe-asia"></i> Табиятка салым – келечекке
+            инвестиция!
+          </h1>
+          <p>
+            Оюн ойно, тапшырма аткар, таштандыларды сат жана акча тап. Биздин
+            планетаны бирге тазалайлы!
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <i class="fas fa-tree"></i>
+            <h3>157</h3>
+            <p>Дарак отургузулду</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-trash-alt"></i>
+            <h3>2,340</h3>
+            <p>Кг таштанды чогултулду</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-users"></i>
+            <h3>1,280</h3>
+            <p>Активдүү колдонуучу</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-trophy"></i>
+            <h3>45</h3>
+            <p>Жашыл баатырлар</p>
+          </div>
+        </div>
+        <div class="cards-grid">
+          <div class="card" onclick="showSection('game')">
+            <i class="fas fa-gamepad card-icon"></i>
+            <h3>🎮 Оюн ойно</h3>
+            <p>Таштанды сорттогон оюн аркылуу упай топто!</p>
+            <span class="card-badge">Упай +10</span>
+          </div>
+          <div class="card" onclick="showSection('tasks')">
+            <i class="fas fa-clipboard-list card-icon"></i>
+            <h3>🌱 Жаратылышка жардам</h3>
+            <p>Дарак отургуз, тазала, видео отчет жүктө</p>
+            <span class="card-badge">Акча +100</span>
+          </div>
+          <div class="card" onclick="showSection('prices')">
+            <i class="fas fa-chart-line card-icon"></i>
+            <h3>💰 Дарак баалары</h3>
+            <p>Кайсы дарак канча сом экенин бил</p>
+          </div>
+          <div class="card" onclick="showSection('recycle')">
+            <i class="fas fa-building card-icon"></i>
+            <h3>🏭 Компаниялар</h3>
+            <p>Пластик, кагаз сат жана акча ал</p>
+          </div>
+          <div class="card" onclick="showSection('chatbot')">
+            <i class="fas fa-comment-dots card-icon"></i>
+            <h3>🤖 Чатбот жардамчы</h3>
+            <p>Күнүмдүк тапшырма алып, видео отчет жүктө</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 1. ОЮН БӨЛҮМҮ ================= -->
+      <section id="game-section" class="section">
+    <h2><i class="fas fa-gamepad"></i> Экологиялык оюндар</h2>
+    <p class="game-intro">Төмөндөгү оюндарды ойноп, упай топтоп, экологиялык билимиңди арттыр!</p>
+    
+    <!-- ========== 1-ОЮН: ТАШТАНДЫ СОРТТОО ========== -->
+    <div class="game-card">
+        <div class="game-header">
+            <i class="fas fa-trash-alt"></i>
+            <h3>Оюн 1: Таштандыны сортто</h3>
+            <span class="game-badge">Drag & Drop</span>
+        </div>
+        <div class="game-body">
+            <p class="game-desc">Таштандыны туура баштыкка сүйрөп сал. Ар бир туура жоопко 5 упай!</p>
+            <div class="sort-game-area">
+                <div class="garbage-item" draggable="true" id="dragItem" data-type="plastic">🍾 Пластик бөтөлкө</div>
+                <div class="bins-container">
+                    <div class="bin" data-bin="plastic">🗑️ Пластик</div>
+                    <div class="bin" data-bin="paper">📄 Кагаз</div>
+                    <div class="bin" data-bin="glass">🥃 Айнек</div>
+                    <div class="bin" data-bin="organic">🍂 Органика</div>
+                </div>
+            </div>
+            <div class="game-score-display">
+                <span><i class="fas fa-star"></i> Упай: <span id="sortScore">0</span></span>
+                <button class="game-reset-btn" id="resetSortGameBtn">🔄 Оюнду баштоо</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 2-ОЮН: ЭКО ВИКТОРИНА ========== -->
+    <div class="game-card">
+        <div class="game-header">
+            <i class="fas fa-question-circle"></i>
+            <h3>Оюн 2: Эко викторина</h3>
+            <span class="game-badge">Суроо-жооп</span>
+        </div>
+        <div class="game-body">
+            <p class="game-desc">Экология боюнча суроолорго жооп бер. Ар бир туура жоопко 10 упай!</p>
+            <div class="quiz-container">
+                <div class="quiz-question" id="quizQuestion">Кандай газ көбүнчө күнөскана эффектин жаратат?</div>
+                <div class="quiz-options" id="quizOptions">
+                    <button class="quiz-opt" data-correct="false">Кислород</button>
+                    <button class="quiz-opt" data-correct="false">Азот</button>
+                    <button class="quiz-opt" data-correct="true">Көмүр кычкыл газы</button>
+                    <button class="quiz-opt" data-correct="false">Суутек</button>
+                </div>
+                <div class="quiz-feedback" id="quizFeedback"></div>
+            </div>
+            <div class="game-score-display">
+                <span><i class="fas fa-star"></i> Упай: <span id="quizScore">0</span></span>
+                <button class="game-reset-btn" id="nextQuizBtn">❓ Кийинки суроо</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 3-ОЮН: ДАРАК ӨСТҮРҮҮ ========== -->
+    <div class="game-card">
+        <div class="game-header">
+            <i class="fas fa-tree"></i>
+            <h3>Оюн 3: Дарак өстүрүү</h3>
+            <span class="game-badge">Симулятор</span>
+        </div>
+        <div class="game-body">
+            <p class="game-desc">Дарагыңды сугарып, жер семиртип өстүр. Толук өскөндө 50 упай аласың!</p>
+            <div class="tree-container">
+                <div class="tree-display">
+                    <div class="tree-emoji" id="treeEmoji">🌱</div>
+                    <div class="tree-stage-text" id="treeStageText">Үрөн</div>
+                    <div class="tree-progress-bar-container">
+                        <div class="tree-progress-fill" id="treeProgressFill" style="width: 0%;"></div>
+                    </div>
+                    <div class="tree-percent" id="treePercent">0%</div>
+                </div>
+                <div class="tree-buttons">
+                    <button class="tree-action" id="waterTreeBtn" disabled>💧 Сугаруу (+5 упай)</button>
+                    <button class="tree-action" id="fertilizeTreeBtn" disabled>🌿 Жер семиртүү (+10 упай)</button>
+                    <button class="tree-action tree-plant" id="plantNewTreeBtn">🌱 Жаңы дарак отургузуу</button>
+                </div>
+            </div>
+            <div class="game-score-display">
+                <span><i class="fas fa-star"></i> Упай: <span id="treeGameScore">0</span></span>
+            </div>
+        </div>
+    </div>
+</section>
+      <!-- ================= 2. ТАПШЫРМА БӨЛҮМҮ ================= -->
+       <section id="tasks-section" class="section">
+    <h2><i class="fas fa-clipboard-list"></i> Жаратылышка кам көрүү тапшырмалары</h2>
+    <p class="tasks-intro">Төмөнкү тапшырмаларды аткарып, видео же сүрөт отчет жүктөп, акча жана упай ал!</p>
+    
+    <div class="tasks-grid" id="tasksContainer">
+        <!-- Тапшырмалар динамикалык түрдө JavaScript аркылуу кошулат -->
+    </div>
+
+    <!-- Отчет жүктөө модалы -->
+    <div id="reportModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModalBtn">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-upload"></i>
+                <h3>Тапшырма отчету</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Тапшырма:</strong> <span id="modalTaskName"></span></p>
+                <p><strong>Сыйлык:</strong> <span id="modalTaskReward"></span></p>
+                
+                <div class="upload-area" id="uploadArea">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <p>Сүрөт же видео жүктөө үчүн чыкылдатыңыз</p>
+                    <input type="file" id="reportFile" accept="image/*,video/*" style="display:none;">
+                </div>
+                
+                <div id="filePreview" class="file-preview"></div>
+                
+                <div class="report-note">
+                    <i class="fas fa-info-circle"></i>
+                    <small>Тапшырманы аткарганыңызды далилдөө үчүн сүрөт же видео жүктөңүз. Админ текшерип, сыйлык берет.</small>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cancel" id="cancelReportBtn">Жокко чыгаруу</button>
+                <button class="btn-submit" id="submitReportBtn">Отчет жүктөө жана тапшырманы бүтүрүү</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Ийгиликтүү отчет үчүн билдирүү -->
+    <div id="successToast" class="toast-message" style="display:none;">
+        <i class="fas fa-check-circle"></i>
+        <span>Отчет ийгиликтүү жүктөлдү! Сыйлык эсебиңизге кошулду.</span>
+    </div>
+</section>
+
+      <!-- ================= 3. ДАРАК ЖАНА ӨСҮМДҮК БААЛАРЫ ================= -->
+      <section id="prices-section" class="section">
+    <h2><i class="fas fa-seedling"></i> Дарак жана өсүмдүк баалары (сом менен)</h2>
+    <div class="prices-table" id="pricesTable">
+        <!-- Жогорудагы prices-container коду ушул жерге келет -->
+         <div class="prices-container">
+    
+    <!-- 1. Ийне жалбырактуулар -->
+    <div class="price-category">
+        <h3 class="category-title">🌲 Ийне жалбырактуулар</h3>
+        <div class="price-list">
+            <div class="price-item"><span class="number">1.</span><span class="name">Карагай</span><span class="price">250 сом</span></div>
+            <div class="price-item"><span class="number">2.</span><span class="name">Туя Смарагд (кичинекей)</span><span class="price">500 сом</span></div>
+            <div class="price-item"><span class="number">3.</span><span class="name">Арча</span><span class="price">800 сом</span></div>
+            <div class="price-item"><span class="number">4.</span><span class="name">Көгүш карагай</span><span class="price">3000 сом</span></div>
+        </div>
+    </div>
+
+    <!-- 2. Мөмө-жемиш дарактары -->
+    <div class="price-category">
+        <h3 class="category-title">🍎 Мөмө-жемиш дарактары (Стандарттык көчөттөр)</h3>
+        <div class="price-list">
+            <div class="price-item"><span class="number">1.</span><span class="name">Алма (Превосход, Голден, Старкримсон ж.б.)</span><span class="price">150-250сом</span></div>
+            <div class="price-item"><span class="number">2.</span><span class="name">Алмурут (Лесная красавица, Талгарка)</span><span class="price">200-300 сом</span></div>
+            <div class="price-item"><span class="number">3.</span><span class="name">Өрүк (Ак-өрүк, Королевский)</span><span class="price">200-350 сом</span></div>
+            <div class="price-item"><span class="number">4.</span><span class="name">Шабдалы (Чемпион, Нектарин)</span><span class="price">250-400 сом</span></div>
+            <div class="price-item"><span class="number">5.</span><span class="name">Алча(Черешня,Вишня)</span><span class="price">250-450 сом</span></div>
+            <div class="price-item"><span class="number">6.</span><span class="name">Кара өрүк (Слива)</span><span class="price">200-300 сом</span></div>
+            <div class="price-item"><span class="number">7.</span><span class="name">Айва (Бий алма)</span><span class="price">250-400 сом</span></div>
+        </div>
+    </div>
+
+    <!-- 3. Жаңгак жана экзотика -->
+    <div class="price-category">
+        <h3 class="category-title">🌰 Экзотика жана Жаңгак түрлөрү</h3>
+        <div class="price-list">
+            <div class="price-item"><span class="number">1.</span><span class="name">Жаңгак (Жергиликтүү)</span><span class="price">200-500 сом</span></div>
+            <div class="price-item"><span class="number">2.</span><span class="name">Чандлер жаңгагы (Турция)</span><span class="price">600-1000 сом</span></div>
+            <div class="price-item"><span class="number">3.</span><span class="name">Бадам (Миндаль)</span><span class="price">350-600 сом</span></div>
+            <div class="price-item"><span class="number">4.</span><span class="name">Мисте (Фисташка)</span><span class="price">400-800 сом</span></div>
+            <div class="price-item"><span class="number">5.</span><span class="name">Хурма / Королек</span><span class="price">400-700 сом</span></div>
+            <div class="price-item"><span class="number">6.</span><span class="name">Инжир</span><span class="price">300-600 сом</span></div>
+            <div class="price-item"><span class="number">7.</span><span class="name">Анар</span><span class="price">300-500 сом</span></div>
+          </div>
+    </div>
+
+    <!-- 4. Мөмөлүү бадалдар (Ягоды) -->
+    <div class="price-category">
+        <h3 class="category-title">🍓 Мөмөлүү бадалдар (Ягоды)</h3>
+        <div class="price-list">
+            <div class="price-item"><span class="number">1.</span><span class="name">Малина (жөнөкөй)</span><span class="price">30-50 сом</span></div>
+            <div class="price-item"><span class="number">2.</span><span class="name">Малина (Ремонтантная - күзүндө берүүчү)</span><span class="price">70-120 сом</span></div>
+            <div class="price-item"><span class="number">3.</span><span class="name">Смородина (Кара, Кызыл)</span><span class="price">120-250 сом</span></div>
+            <div class="price-item"><span class="number">4.</span><span class="name">Крыжовник</span><span class="price">150-300 сом</span></div>
+            <div class="price-item"><span class="number">5.</span><span class="name">Кулпунай (Альбион ж.б. сорттору)</span><span class="price"> 15-30 сом (даанасы)</span></div>
+            <div class="price-item"><span class="number">6.</span><span class="name">Жүзүм (Дамский пальчик, Тайфи ж.б.)</span><span class="price">150-500 сом</span></div>
+            <div class="price-item"><span class="number">7.</span><span class="name">Чычырканак (Облепиха)</span><span class="price">200-400 сом</span></div>
+        </div>
+    </div>
+
+    <!-- 5. Гүлдөр -->
+    <div class="price-category">
+        <h3 class="category-title">🌸 Гүлдөр жана бадалдар (Кооздук үчүн)</h3>
+        <div class="price-list">
+            <div class="price-item"><span class="number">1.</span><span class="name">Роза (ар кандай сорттор)</span><span class="price">200 сом</span></div>
+            <div class="price-item"><span class="number">2.</span><span class="name">Гортензия</span><span class="price">1000 сом</span></div>
+            <div class="price-item"><span class="number">3.</span><span class="name">Сирень (Сорттук)</span><span class="price">700 сом</span></div>
+            <div class="price-item"><span class="number">4.</span><span class="name">Спирея</span><span class="price">450 сом</span></div>
+            <div class="price-item"><span class="number">5.</span><span class="name">Самшит</span><span class="price">280 сом</span></div>
+            <div class="price-item"><span class="number">6.</span><span class="name">Байчечекей</span><span class="price">90 сом</span></div>
+            <div class="price-item"><span class="number">7.</span><span class="name">Кызгалдак</span><span class="price">50 сом</span></div>
+            <div class="price-item"><span class="number">8.</span><span class="name">Наргиз</span><span class="price">80 сом</span></div>
+        </div>
+    </div>
+
+    <!-- 6. Декоративдүү дарактар -->
+    <div class="price-category">
+        <h3 class="category-title">🌳 Декоративдүү дарактар</h3>
+        <div class="price-list">
+            <div class="price-item"><span class="number">1.</span><span class="name">Кайың</span><span class="price">1000 сом</span></div>
+            <div class="price-item"><span class="number">2.</span><span class="name">Клён</span><span class="price">2500 сом</span></div>
+            <div class="price-item"><span class="number">3.</span><span class="name">Каштан</span><span class="price">1500 сом</span></div>
+            <div class="price-item"><span class="number">4.</span><span class="name">Павловния</span><span class="price">500 сом</span></div>
+            <div class="price-item"><span class="number">5.</span><span class="name">Тал (Ива плакучая)</span><span class="price">1000 сом</span></div>
+            <div class="price-item"><span class="number">6.</span><span class="name">Липа</span><span class="price">2000 сом</span></div>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+</section>
+      <!-- ================= 4. КОМПАНИЯЛАР МЕНЕН БАЙЛАНЫШ (КАЙРА ИШТЕТҮҮ) ================= -->
+      <section id="recycle-section" class="section">
+        <h2><i class="fas fa-recycle"></i> Кайра иштетүүчү компаниялар</h2>
+        <p>Пластик, кагаз, айнек жана башка таштандыларды сатып, акча тап!</p>
+        <div class="companies-list" id="companiesContainer"></div>
+        <div class="sell-panel">
+          <h3>Өзүңдүн таштандыңды сатуу</h3>
+          <select id="wasteType">
+            <option value="plastic">Пластик (15 сом/кг)</option>
+            <option value="paper">Кагаз (8 сом/кг)</option>
+            <option value="glass">Айнек (5 сом/кг)</option>
+          </select>
+          <input
+            type="number"
+            id="kgAmount"
+            placeholder="Килограмм"
+            min="0.1"
+            step="0.1"
+          />
+          <button id="sellWasteBtn">Сатуу</button>
+          <p id="sellMessage"></p>
+        </div>
+      </section>
+
+      <!-- ================= 5. ЧАТБОТ (тапшырма берет, видео отчет) ================= -->
+      <section id="chatbot-section" class="section">
+        <h2><i class="fas fa-robot"></i> EcoBot — Сенин жардамчың</h2>
+        <div class="chat-window">
+          <div class="chat-messages" id="chatMessages">
+            <div class="bot-msg">
+              👋 Салам! Мен бүгүн сага тапшырма берем. "1 дарак отургуз" же
+              "көчөдөгү таштандыларды тазала". Даяр болсоң, тапшырманы аласың!
+            </div>
+          </div>
+          <div class="chat-input">
+            <button id="getTaskBtn">🎯 Жаңы тапшырма ал</button>
+            <button id="uploadTaskVideoBtn">📤 Видео отчет жүктө</button>
+          </div>
+        </div>
+        <div id="chatbotVideoModal" style="display: none" class="modal">
+          <div class="modal-content">
+            <span class="close-chat-modal">&times;</span>
+            <h3>Чатбот тапшырмасына отчет</h3>
+            <p id="currentTaskDesc"></p>
+            <input type="file" id="chatVideoInput" accept="image/*,video/*" />
+            <button id="submitChatReportBtn">Отчет жиберүү</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. ПРОФИЛЬ ================= -->
+      <!-- ================= ПРОФИЛЬ (Popolife стилинде) ================= -->
+<section id="profile-section" class="section">
+    <div class="profile-container">
+        
+        <!-- Үстүнкү жабын (Cover) -->
+        <div class="profile-cover">
+            <div class="profile-cover-img"></div>
+            <div class="profile-avatar">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Avatar" id="avatarImg">
+                <label for="avatarUpload" class="avatar-edit">
+                    <i class="fas fa-camera"></i>
+                </label>
+                <input type="file" id="avatarUpload" accept="image/*" style="display:none">
+            </div>
+            <div class="profile-edit-icon">
+                <i class="fas fa-pencil-alt" id="editProfileBtn"></i>
+            </div>
+        </div>
+
+        <!-- Колдонуучу маалыматы -->
+        <div class="profile-info">
+            <h2 id="userName">Жашыл Баатыр</h2>
+            <p class="user-bio" id="userBio">🌿 Экологиялык активист | Табиятты сүйөм 🌍</p>
+            <p class="user-location"><i class="fas fa-map-marker-alt"></i> <span id="userLocation">Бишкек, Кыргызстан</span></p>
+            <div class="user-stats">
+                <div class="stat">
+                    <span class="stat-number" id="profileSomStat">0</span>
+                    <span class="stat-label">сом</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="profilePointsStat">0</span>
+                    <span class="stat-label">упай</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="completedTasksStat">0</span>
+                    <span class="stat-label">тапшырма</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="treesPlantedStat">0</span>
+                    <span class="stat-label">дарак</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Жетишкендиктер / Бейджиктер -->
+        <div class="achievements-section">
+            <h3><i class="fas fa-medal"></i> Менин жетишкендиктерим</h3>
+            <div class="achievements-grid" id="achievementsGrid">
+                <div class="achievement unlocked">
+                    <i class="fas fa-seedling"></i>
+                    <span>Жашыл Баатыр</span>
+                </div>
+                <div class="achievement unlocked">
+                    <i class="fas fa-trash-alt"></i>
+                    <span>Тазалоо Мастер</span>
+                </div>
+                <div class="achievement locked">
+                    <i class="fas fa-tree"></i>
+                    <span>10 дарак</span>
+                </div>
+                <div class="achievement locked">
+                    <i class="fas fa-recycle"></i>
+                    <span>Эко Лидер</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Активдүүлүк графиги (календарь) -->
+        <div class="activity-section">
+            <h3><i class="fas fa-calendar-alt"></i> Активдүүлүк</h3>
+            <div class="activity-grid" id="activityGrid">
+                <!-- Жөнөкөй прогресс тилкеси -->
+                <div class="progress-bar-container">
+                    <div class="progress-label">Бул айда 10 тапшырма</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="monthlyProgress" style="width: 40%;"></div>
+                    </div>
+                    <div class="progress-stats"><span id="completedThisMonth">4</span>/10 тапшырма</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Профилди түзөтүү модалы -->
+        <div id="editProfileModal" class="modal" style="display:none;">
+            <div class="modal-content">
+                <span class="close-modal close-edit-modal">&times;</span>
+                <h3>Профилди түзөтүү</h3>
+                <label>Аты-жөнү:</label>
+                <input type="text" id="editUserName" placeholder="Атыңыз">
+                <label>Биография:</label>
+                <textarea id="editUserBio" rows="2" placeholder="Өзүңүз жөнүндө..."></textarea>
+                <label>Жашаган жери:</label>
+                <input type="text" id="editUserLocation" placeholder="Шаар, өлкө">
+                <button id="saveProfileBtn" class="btn-primary">Сактоо</button>
+            </div>
+        </div>
+
+        <!-- Прогрести баштоо баскычы -->
+        <div class="profile-actions">
+            <button id="resetProgressBtn" class="btn-secondary">🔄 Прогрести баштоо</button>
+        </div>
+    </div>
+</section>
+
+    <footer>
+      <p>
+        🌿 EcoPay — Табиятка салым, келечекке инвестиция! Бардык укуктар
+        корголгон.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
